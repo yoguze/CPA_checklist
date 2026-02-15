@@ -1,26 +1,105 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: white;
+  color: black;
+  font-family: sans-serif;
+}
+
+.container {
+  padding: 40px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  border-bottom: 1px solid #333;
+  padding: 10px;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #222;
+}
+
+/* ===== 教科色分け ===== */
+.subject.FC { color: red; }
+.subject.MAC { color: orange; }
+.subject.MAT { color: yellowgreen; }
+.subject.FT { color: #4da6ff; }
+.subject.CL { color: yellow; }
+.subject.AT { color: #66e0ff; }
+
+/* ===== 深刻度 ===== */
+.severity.high {
+  color: red;
+  font-weight: bold;
+}
+
+/* ===== 状態色分け ===== */
+.status.未修正 {
+  color: gray;
+}
+
+.status.修正1回目 {
+  color: #4da6ff;
+}
+
+.status.危険 {
+  color: red;
+}
+
+/* ===== 共通バッジ ===== */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+}
+
+/* ===== 教科カラー ===== */
+.subject-FC {
+  background-color: #e53935; /* 赤 */
+}
+
+.subject-MAC {
+  background-color: #fb8c00; /* 橙 */
+}
+
+.subject-MAT {
+  background-color: #9ccc65; /* 黄緑 */
+}
+
+.subject-FT {
+  background-color: #1e88e5; /* 青 */
+}
+
+.subject-CL {
+  background-color: #fdd835; /* 黄色 */
+  color: black; /* 黄色だけ白だと見づらい */
+}
+
+.subject-AT {
+  background-color: #26c6da; /* 水色 */
+}
+
+/* ===== 状態カラー ===== */
+.status-未修正 {
+  background-color: #9e9e9e; /* グレー */
+}
+
+.status-修正1回目 {
+  background-color: #1e88e5; /* 青 */
+}
+
+.status-危険 {
+  background-color: #e53935; /* 赤 */
+}
+
+.status-importOK {
+  background-color: #43a047; /* 緑 */
 }
